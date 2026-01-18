@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+</head>
+
+<body>
+    <input id="Mmass" value="95" type="text">
+    <input id="Mheight" value="1.88" type="text">
+    <input id="Jmass" value="85" type="text">
+    <input id="Jheight" value="1.76" type="text">
+    <button id="btnCal">Calculate</button>
+
+    <script>
+        var btnCal = document.getElementById('btnCal');
+
+        btnCal.onclick = () => {
+            var Mmass = Number(document.getElementById('Mmass').value);
+            var Mheight = Number(document.getElementById('Mheight').value);
+            var Jmass = Number(document.getElementById('Jmass').value);
+            var Jheight = Number(document.getElementById('Jheight').value);
+
+            var MBMI = Mmass / (Mheight ** 2);
+            var JBMI = Jmass / (Jheight ** 2);
+
+            if (MBMI > JBMI) {
+                console.log(`Mark's BMI (${MBMI.toFixed(1)}) is higher than John's (${JBMI.toFixed(1)})!`);
+            } else {
+                console.log(`John's BMI (${JBMI.toFixed(1)}) is higher than Mark's (${MBMI.toFixed(1)})!`);
+            }
+        }
+    </script>
+</body>
+
+</html>

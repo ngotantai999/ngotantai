@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input id="Mmass" value="95" type="text">
+    <input id="Mheight" value="1.88" type="text">
+    <input id="Jmass" value="85" type="text">
+    <input id="Jheight" value="1.76" type="text">
+    <button id="btnCal">Calculate</button>
+
+    <script>
+        var Mmass = document.getElementById('Mmass').value;
+        var Mheight = document.getElementById('Mheight').value;
+        var Jmass = document.getElementById('Jmass').value;
+        var Jheight = document.getElementById('Jheight').value;
+        var btnCal = document.getElementById('btnCal');
+
+        var MBMI = (Mmass / (Math.pow(Mheight, 2)));
+        var JBMI = (Jmass / (Math.pow(Jheight, 2)));
+        console.log(MBMI);
+        console.log(JBMI);
+
+        btnCal.onclick = () => {
+            var bool = MBMI > JBMI; 
+            if (bool) {
+                console.log('true');
+            } else {
+                console.log('false');
+            }
+        }
+
+    </script>
+</body>
+
+</html>

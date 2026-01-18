@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Challenge #3</title>
+</head>
+
+<body>
+
+    <input id="d1" value="97" type="text"> 
+    <input id="d2" value="112" type="text"> 
+    <input id="d3" value="101" type="text"> 
+
+    <br><br>
+
+    <input id="k1" value="109" type="text"> 
+    <input id="k2" value="95" type="text">  
+    <input id="k3" value="106" type="text"> 
+
+    <br><br>
+
+    <button id="btnCal">Calculate</button>
+
+    <script>
+        var d1 = document.getElementById('d1');
+        var d2 = document.getElementById('d2');
+        var d3 = document.getElementById('d3');
+
+        var k1 = document.getElementById('k1');
+        var k2 = document.getElementById('k2');
+        var k3 = document.getElementById('k3');
+
+        var btnCal = document.getElementById('btnCal');
+
+        btnCal.onclick = () => {
+
+            var dolphinsAvg =
+                (Number(d1.value) + Number(d2.value) + Number(d3.value)) / 3;
+
+            var koalasAvg =
+                (Number(k1.value) + Number(k2.value) + Number(k3.value)) / 3;
+
+            console.log("Dolphins Avg:", dolphinsAvg);
+            console.log("Koalas Avg:", koalasAvg);
+
+            if (dolphinsAvg > koalasAvg && dolphinsAvg >= 100) {
+                console.log("Dolphins win the trophy 🏆");
+            } else if (koalasAvg > dolphinsAvg && koalasAvg >= 100) {
+                console.log("Koalas win the trophy 🏆");
+            } else if (
+                dolphinsAvg === koalasAvg &&
+                dolphinsAvg >= 100 &&
+                koalasAvg >= 100
+            ) {
+                console.log("It's a draw 🤝");
+            } else {
+                console.log("No team wins the trophy ❌");
+            }
+        };
+    </script>
+</body>
+
+</html>
